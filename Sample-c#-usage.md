@@ -1,4 +1,6 @@
- public class Sample
+Here is an example of how you might use this class!
+
+        public class Sample
         {
             //shared boolean to track if you're connected
             public bool IsConnected { get { return DmxController<DMXProUSB>.Connected; } }
